@@ -82,7 +82,7 @@ function start(){
   names=null; turn=1; seen=new Map(); blocked=new Set(); active=level=null;
   show(title("For two","Who’s playing?")+`
   <form id="players" autocomplete="off">
-    <div class="row">${["heart","star"].map((k,i)=>`<label><span>${icon(k)} Player ${i+1}</span><input name="p${i}" maxlength="22" required pattern=".*\\S.*" placeholder="Name or nickname" autocomplete="off"></label>`).join("")}</div>
+    <div class="row">${["heart","star"].map((k,i)=>`<label><span>${icon(k)} Player ${i+1}</span><input name="p${i}" maxlength="22" required pattern=".*\\S.*" placeholder="Name" autocomplete="off"></label>`).join("")}</div>
     <div class="rule">${icon("heart")}<div>Either of you can skip any card. No penalty. No pressure. Ask before touching.</div></div>
     <label class="check"><input type="checkbox" required>We’re both 18 or older and want to play.</label>
     <button class="primary full">Choose a level ${icon("arrow")}</button>
