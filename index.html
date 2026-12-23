@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#180e1e">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src data:; base-uri 'none'; form-action 'none'">
+<title>Velvet · Truth or Dare for Two</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+<script defer src="questions.js"></script>
+<script defer src="script.js"></script>
+</head>
+<body>
+<svg width="0" height="0" aria-hidden="true" class="defs" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<linearGradient id="rose" x2=".8" y2="1"><stop stop-color="#d66a85"/><stop offset="1" stop-color="#80183f"/></linearGradient>
+<linearGradient id="plum" x2=".6" y2="1"><stop stop-color="#613457"/><stop offset="1" stop-color="#28142e"/></linearGradient>
+<linearGradient id="ruby" x2="0" y2="1"><stop stop-color="#ffd6b8"/><stop offset="1" stop-color="#ff7394"/></linearGradient>
+<path id="star" d="M0-12Q1-1 8 0Q1 1 0 12Q-1 1-8 0Q-1-1 0-12" fill="currentColor" stroke="none"/>
+<path id="heart" d="M0 24C-7 16-29 4-29-10C-29-27-9-30 0-16C9-30 29-27 29-10C29 4 7 16 0 24Z"/>
+<g id="edge" fill="none" stroke="#ffd494" stroke-width=".9">
+<rect x="-67" y="-98" width="134" height="196" rx="12"/>
+<path d="M-48-93H48Q48-79 62-79V79Q48 79 48 93H-48Q-48 79-62 79V-79Q-48-79-48-93Z"/>
+<circle r="48"/><circle r="51" stroke-dasharray="1 4"/>
+<use href="#star" y="-69"/><use href="#star" y="69"/>
+<path d="M-23-69h13m20 0h13M-23 69h13m20 0h13"/>
+</g>
+<g id="ray"><path d="M0-34v-10M4-36l1-4" stroke="#ffe0ad" stroke-width="1.3"/></g>
+<g id="rays"><use href="#ray"/><use href="#ray" transform="rotate(15)"/><use href="#ray" transform="rotate(30)"/><use href="#ray" transform="rotate(45)"/><use href="#ray" transform="rotate(60)"/><use href="#ray" transform="rotate(75)"/></g>
+</defs></svg>
+<header>
+<div class="brand"><svg viewBox="-24 -24 48 48" aria-hidden="true"><rect x="-17" y="-15" width="21" height="31" rx="4" transform="rotate(-20)" fill="none" stroke="currentColor" stroke-width="2"/><g transform="translate(6 0) rotate(14)"><rect x="-11" y="-16" width="23" height="32" rx="4" fill="currentColor"/><use href="#heart" fill="#31152c" transform="scale(.26)"/></g></svg>Velvet</div>
+<nav id="tools"></nav>
+</header>
+<main>
+<section id="intro">
+<svg class="art" viewBox="0 0 400 272" aria-hidden="true">
+<g fill="none" stroke="#edb171" opacity=".48" stroke-width=".7"><ellipse cx="200" cy="137" rx="184" ry="77" transform="rotate(-18 200 137)"/><circle cx="200" cy="137" r="128" stroke-dasharray="1 6"/></g>
+<g transform="translate(148 132) rotate(-17)">
+<rect x="-73" y="-104" width="146" height="208" rx="16" fill="url(#plum)" stroke="#eda983"/>
+<use href="#edge"/><path d="M9-33A34 34 0 1 0 29 18A32 32 0 0 1 9-33" fill="#ffdb9f"/>
+<use href="#star" x="14" y="-10"/><use href="#star" transform="translate(29 -20) scale(.45)"/>
+</g>
+<g transform="translate(250 140) rotate(14)">
+<rect x="-73" y="-104" width="146" height="208" rx="16" fill="url(#rose)" stroke="#ffcfaa"/>
+<use href="#edge"/><use href="#rays"/><use href="#rays" transform="rotate(90)"/><use href="#rays" transform="rotate(180)"/><use href="#rays" transform="rotate(270)"/>
+<use href="#heart" fill="url(#ruby)" stroke="#ffe5b2"/>
+<use href="#heart" transform="translate(-49 -67) scale(.19)" fill="#ffdaaa"/><use href="#heart" transform="translate(49 67) rotate(180) scale(.19)" fill="#ffdaaa"/>
+</g>
+<use href="#star" x="44" y="103"/><use href="#star" x="351" y="181"/><use href="#star" transform="translate(331 39) scale(1.5)"/><use href="#star" transform="translate(63 218) scale(.66)"/><use href="#star" x="197" y="17"/>
+</svg>
+<h1>Truth <i>or</i> Dare</h1>
+<p>A little closer with every card.</p>
+</section>
+<section id="app" tabindex="-1"></section>
+</main>
+<footer><span>✦</span> Two players · One device · Just us <span>✦</span></footer>
+</body></html>
