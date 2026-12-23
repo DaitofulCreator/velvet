@@ -33,7 +33,7 @@ try {
 } catch { storageOK = false; }
 function save(list) {
   try { localStorage.setItem(key,JSON.stringify(list)); custom=list; return true; }
-  catch { $(".error").textContent="Storage unavailable. Try opening the game via localhost."; return false; }
+  catch { $(".error").textContent="This browser can’t save cards. Try another browser."; return false; }
 }
 const built = [];
 for (const [level,deck] of Object.entries(decks)) {
@@ -83,7 +83,7 @@ function start(){
   show(title("For two","Who’s playing?")+`
   <form id="players" autocomplete="off">
     <div class="row">${["heart","star"].map((k,i)=>`<label><span>${icon(k)} Player ${i+1}</span><input name="p${i}" maxlength="22" required pattern=".*\\S.*" placeholder="Name or nickname" autocomplete="off"></label>`).join("")}</div>
-    <div class="rule">${icon("heart")}<div>Skip any card, anytime. No points lost. No pressure. Always ask before touching.</div></div>
+    <div class="rule">${icon("heart")}<div>Either of you can skip any card. No penalty. No pressure. Ask before touching.</div></div>
     <label class="check"><input type="checkbox" required>We’re both 18 or older and want to play.</label>
     <button class="primary full">Choose a level ${icon("arrow")}</button>
   </form>`);
@@ -91,23 +91,23 @@ function start(){
 const extras = () => '<div class="links">'+btn("joke",icon("smile")+" Joke break","plain")+btn("add",icon("plus")+" Add your own","plain")+'</div>';
 function selectLevel(){
   level=active=null; blocked.clear();
-  const copy=["Memories, dreams & little joys","Flirting, dates & kisses","Turn-ons & slow kisses","Secrets, fantasies & bold dares"];
-  show(title("Choose a level","Set the mood")+levels.map((l,i)=>btn("level"+i,
+  const copy=["Good times & silly dares","Flirting, dates & kisses","Turn-ons & slow kisses","Secrets, fantasies & bold dares"];
+  show(title("For two","Pick your level")+levels.map((l,i)=>btn("level"+i,
     `<span class="badge">${icon(["heart","star","fire","moon"][i])}</span><span><strong>${l}</strong><small>${copy[i]}</small></span>${icon(i>1?"lock":"arrow")}`,"level")).join("")+
-    '<p>Both players must agree to unlock the last two levels.</p>'+extras());
+    '<p>Spicy and After Dark only start if you both agree.</p>'+extras());
 }
 function checklist(){
   return '<div class="topics">'+Object.entries(topics).map(([id,label])=>`<label class="check"><input type="checkbox" name="tag" value="${id}" autocomplete="off">${label}</label>`).join("")+'</div>';
 }
 function handoff(i){
-  show(title(level+" · Player "+(i+1),"Pass to "+esc(names[i]))+
-    '<p>Only this player should look at the screen. Pass the device back after confirming.</p>'+
+  show(title(level+" · Player "+(i+1),"Screen for "+esc(names[i]))+
+    '<p>Only this player should look. The other player can look away now.</p>'+
     btn("ready"+i,"I’m "+esc(names[i])+" · Continue","primary full")+btn("levels","Choose another level","plain full"));
 }
 function consent(i){
-  show(title(level+" · Player "+(i+1),esc(names[i])+", are you in?")+
-    '<p>Only agree if you want to. You can skip, switch levels or stop anytime.</p>'+
-    (level===dark?'<div class="rule">'+icon("lock")+'Pick what you want to skip. We’ll hide those cards for both of you. Your picks stay private.</div>'+checklist():"")+
+  show(title(level+" · Player "+(i+1),esc(names[i])+", want to play?")+
+    '<p>You can say no, skip a card or stop anytime.</p>'+
+    (level===dark?'<div class="rule">'+icon("lock")+'Tick the topics you don’t want. We’ll skip them for both of you. We won’t show who picked what.</div>'+checklist():"")+
     btn("agree"+i,"I agree","primary full")+btn("levels","Choose another level","plain full"));
 }
 function pool(type){
@@ -130,20 +130,20 @@ function choose(){
   const types=["Truth","Dare"].filter(t=>pool(t).length);
   const heading=title("Turn "+turn+" · Player "+((turn-1)%2+1),esc(names[(turn-1)%2])+"’s turn");
   show(btn("levels",level+" · Change","pill")+heading+
-    (types.length ? '<p>Pick Truth, Dare or Random.</p><div class="actions">'+types.map(t=>btn(t,icon(t==="Truth"?"heart":"bolt")+t,"choice")).join("")+'</div>'+
+    (types.length ? '<p>Pick Truth or Dare. Tap Random to let the game pick.</p><div class="actions">'+types.map(t=>btn(t,icon(t==="Truth"?"heart":"bolt")+t,"choice")).join("")+'</div>'+
     btn("random",icon("shuffle")+" Random","primary full")+extras():
-    '<p>No cards available with these settings. Your choices stay private.</p>'+btn("levels","Pick another level","primary full")));
+    '<p>No cards left to play. Try another level.</p>'+btn("levels","Pick another level","primary full")));
 }
 function displayCard(){
   show(btn("levels",level+" · Change","pill")+title("Turn "+turn+" · "+active.type,esc(names[(turn-1)%2])+"’s turn")+
     '<article class="card"><div class="label">'+active.type+'</div><div class="quote">'+esc(active.text)+'</div></article>'+
     (remaining?btn("timer","Start timer · "+remaining+"s"):"")+
     '<div class="actions">'+btn("skip","Skip","")+btn("done","Done","primary")+btn("next","Next →","")+'</div>'+
-    '<p>Skip freely. Ask first and wait for a clear yes.</p>'+extras());
+    '<p>You can skip. Ask before touching and wait for a yes.</p>'+extras());
 }
 function timer(){
   const b=$('[data-action="timer"]');
-  if(tick){clearInterval(tick);tick=null;b.textContent="Resume · "+remaining+"s";return;}
+  if(tick){clearInterval(tick);tick=null;b.textContent="Continue · "+remaining+"s";return;}
   remaining ||= active.seconds;
   end=Date.now()+remaining*1000;
   b.textContent="Pause · "+remaining+"s";
@@ -156,22 +156,22 @@ function timer(){
 function back(){if(active) displayCard();else if(level) choose();else selectLevel();}
 function joke(){
   const item=draw("jokes",jokes.map(text=>({text})));
-  show(title("Joke break","Sorry in advance.")+'<div class="card"><div class="quote">'+esc(item.text)+'</div></div>'+btn("joke","Another awful joke")+btn("back","Back to game","primary full"));
+  show(title("Joke break","Ready to laugh?")+'<div class="card"><div class="quote">'+esc(item.text)+'</div></div>'+btn("joke","Next joke")+btn("back","Back to game","primary full"));
 }
 function add(msg=""){
-  show(title("Your deck","Add your own")+`
-    <p>Saved in this browser. Anyone using this browser can see them. Keep them private, safe and optional.</p>
+  show(title("Your cards","Add your own")+`
+    <p>Anyone using this browser can see your saved cards. Keep dares safe. You can always skip.</p>
     <form id="editor" autocomplete="off">
     <div class="row"><label>Level<select name="level">${levels.map(l=>`<option ${l===level?"selected":""}>${l}</option>`).join("")}</select></label>
     <label>Card<select name="type"><option>Truth</option><option>Dare</option></select></label></div>
     <label>Your card<textarea name="text" rows="3" required maxlength="240"></textarea></label>
-    <label id="duration" hidden>Optional timer in seconds<input type="number" min="1" max="300" name="seconds"></label>
-    <div id="tagbox" hidden><p>Pick all topics on this card. Choose at least one.</p>${checklist()}</div>
-    <p class="error" role="status">${storageOK?msg:"Storage unavailable. Try localhost."}</p>
+    <label id="duration" hidden>Timer in seconds (or leave blank)<input type="number" min="1" max="300" name="seconds"></label>
+    <div id="tagbox" hidden><p>Tick every topic on your card. Pick at least one.</p>${checklist()}</div>
+    <p class="error" role="status">${storageOK?msg:"This browser can’t save cards."}</p>
     <button class="primary full">Save card</button>
     </form>`+btn("back","Back to game")+
-    (level===dark?'<p>Manage saved cards from level selection.</p>':
-    `<details><summary>Manage saved cards (${custom.length})</summary>${custom.map((c,i)=>'<div class="saved">'+esc(c.level+" · "+c.type+" — "+c.text)+btn("delete"+i,"Delete","plain")+'</div>').join("")}</details>`));
+    (level===dark?'<p>To see saved cards, leave After Dark and tap Add your own.</p>':
+    `<details><summary>My saved cards (${custom.length})</summary>${custom.map((c,i)=>'<div class="saved">'+esc(c.level+" · "+c.type+" — "+c.text)+btn("delete"+i,"Delete","plain")+'</div>').join("")}</details>`));
   $("#editor").onchange=editorFields;editorFields();
 }
 function editorFields(){
@@ -189,7 +189,7 @@ app.addEventListener("submit",e=>{
   let error="";
   if(!c.text) error="Write your card first.";
   else if(c.level===dark&&!c.tags.length) error="Pick the topics in your card first.";
-  else if(built.concat(custom).some(x=>x.text.toLowerCase()===c.text.toLowerCase())) error="That card already exists.";
+  else if(built.concat(custom).some(x=>x.text.toLowerCase()===c.text.toLowerCase())) error="That card is already in the game.";
   if(error) $(".error").textContent=error;
   else if(save(custom.concat(c))) add("Card saved.");
 });
@@ -203,7 +203,7 @@ document.addEventListener("click",e=>{
     if(previousScreen)return;
     const saved=document.createDocumentFragment();
     saved.append(...app.childNodes);
-    show(title("New round","Reset the game?")+'<p>Clear turns, agreements, topic choices and card history. Keep names and saved cards.</p>'+btn("restart","Reset game","primary full")+btn("backReset","Cancel"));
+    show(title("New round","Reset the game?")+'<p>Start again at turn 1. Only names and saved cards stay. You’ll both choose again.</p>'+btn("restart","Reset game","primary full")+btn("backReset","Cancel"));
     previousScreen=saved;
     return;
   }
