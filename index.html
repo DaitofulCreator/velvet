@@ -4,10 +4,17 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,interactive-widget=resizes-content">
 <meta name="theme-color" content="#180e1e">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src data:; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; worker-src 'self'; manifest-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
 <title>Velvet · Truth or Dare for Two</title>
-<link rel="icon" href="data:,">
-<link rel="stylesheet" href="style.css?v=6">
+<meta name="author" content="Daitoful">
+<meta name="apple-mobile-web-app-title" content="Velvet">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-180.png">
+<script defer src="install.js"></script>
+<link rel="stylesheet" href="style.css?v=7">
 <script defer src="questions.js?v=5"></script>
 <script defer src="script.js?v=6"></script>
 </head>
@@ -31,7 +38,7 @@
 </defs></svg>
 <header>
 <div class="brand"><svg viewBox="-24 -24 48 48" aria-hidden="true"><rect x="-17" y="-15" width="21" height="31" rx="4" transform="rotate(-20)" fill="none" stroke="currentColor" stroke-width="2"/><g transform="translate(6 0) rotate(14)"><rect x="-11" y="-16" width="23" height="32" rx="4" fill="currentColor"/><use href="#heart" fill="#31152c" transform="scale(.26)"/></g></svg>Velvet</div>
-<nav id="tools"></nav>
+<div class="topActions"><button id="install" hidden>Install</button><nav id="tools"></nav></div>
 </header>
 <main>
 <section id="intro">
@@ -51,9 +58,16 @@
 <use href="#star" x="44" y="103"/><use href="#star" x="351" y="181"/><use href="#star" transform="translate(331 39) scale(1.5)"/><use href="#star" transform="translate(63 218) scale(.66)"/><use href="#star" x="197" y="17"/>
 </svg>
 <h1>Truth <i>or</i> Dare</h1>
-<p>One question or dare at a time.</p>
+<p>A game for two · By Daitoful</p>
 </section>
 <section id="app" tabindex="-1"></section>
 </main>
 <footer><span>✦</span> Two players · One device · Just us <span>✦</span></footer>
+<dialog id="installHelp" aria-labelledby="appTitle">
+<img width="86" height="86" src="icon-192.png" alt="">
+<h2 id="appTitle">Velvet</h2>
+<p>Truth or Dare · By Daitoful</p>
+<p id="instructions"></p>
+<button class="primary full" id="closeHelp">Got it</button>
+</dialog>
 </body></html>

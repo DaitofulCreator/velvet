@@ -216,3 +216,12 @@ summary{min-height:44px;padding:10px 0}
  .links button{padding-inline:5px;font-size:13px}
 }
 @media(max-height:320px){header{position:relative}}
+
+.topActions{display:flex;align-items:center;gap:8px;max-width:100%;flex-wrap:wrap}
+#install{padding:8px 15px;min-height:44px;border-radius:24px;color:var(--gold);border-color:#efc48b65}
+#installHelp{width:min(90%,370px);padding:26px;color:#fff4ea;background:#30182f;border:1px solid var(--line);border-radius:26px;text-align:center}
+#installHelp::backdrop{background:#0c0415cc}
+#installHelp img{border-radius:24%;margin-bottom:12px}
+#installHelp h2{margin-bottom:5px}
+#instructions{margin:20px 0;font-size:16px;color:inherit}
+@media(max-width:324px){.topActions{margin-inline:auto}.home .brand{font-size:20px}.home .topActions{margin:0;gap:4px}#install{padding:8px 10px;font-size:14px}}
