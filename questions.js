@@ -65,8 +65,8 @@ Make me laugh without making a sound.|15
 Give me a funny nickname based on my habits.
 Pick one silly rule for our future home.
 Make me laugh using only your eyebrows.|10
-Guess my favourite dessert. I'll tell you if you're right.
-Show me the emoji that looks most like me using your face.
+Guess my favourite dessert.
+Copy the emoji I use most.
 Pick our next date. Keep it under ₹200.
 Say something sweet in your sleepiest voice.
 Copy how I act when I'm running late.
@@ -78,7 +78,7 @@ Name three things we're good at together.|10
 Tell me your favourite part of our first date.
 Try saying my name five times without smiling.
 Guess what snack I'm craving right now.
-Wake me up like it's Monday and I'm late. I'll pretend to sleep.
+Do your best impression of my alarm.
 Sing one sentence about my favourite food.
 Copy my face when I'm trying to hide a laugh.
 Pick a silly name for our future pet.
@@ -123,7 +123,7 @@ Am I shy or bold when I flirt?
 What do I do when I'm excited that you find cute?
 What's a sweet text you secretly hope to wake up to?
 Would you pick one long kiss or three quick ones?
-Have you ever made up a reason to spend more time with me?
+Have you ever made an excuse just to see me?
 What would you write in a tiny love note to me?
 Who do you think is better at flirting?
 When did you feel shy trying to flirt with me?
@@ -135,7 +135,7 @@ Which of our conversations felt like a date?
 What kind of eye contact makes you look away first?
 What do I do that distracts you mid-sentence?
 What song would make you pull me into a dance?
-What little surprise would turn an ordinary night into a date?
+What surprise would make your night?
 Which of my laughs do you like best?
 What have I said that made you think ‘wow, that's hot’?
 Who was more nervous before our first kiss?
@@ -238,7 +238,7 @@ Tell me what you'd love to do with me at midnight.
 Slow dance with me if we both want to. No music.|30
 Tell me the last time I looked hot without trying.
 Tell me one new way you'd like us to kiss.
-Whisper a thought you had when you first saw me tonight.
+Whisper what you first thought when you saw me.
 Say my name in your hottest voice.
 Ask me the flirty question you've been holding back.
 Finish this out loud. “I can't focus when you…”
@@ -257,12 +257,12 @@ Tell me what you'd love to hear me whisper tonight.
 Tell me the boldest text you almost sent me.
 Ask me for a goodnight kiss like you don't want to leave.
 Ask me which I like more, teasing or kissing.
-Tell me one thing that's off limits tonight.
+Tell me one thing you don't want to do tonight.
 Say the dare you secretly hoped you'd get.
 Tell me what would make you stay up late with me.
 Tell me when you first wanted to kiss me.
 Make me blush without saying anything.|15
-Tell me what stopped you the last time we almost kissed.
+Tell me why you held back from kissing me.
 Whisper what would make you forget the movie was on.
 Tell me one thing I do that makes you weak.
 If we both want to kiss, pause for three seconds first.
@@ -272,8 +272,8 @@ Finish this out loud. “Tonight, I'd love it if we…”
 },
 "After Dark": {
 Truth: lines(`
-secrets:What surprised you about what you like in bed?
-secrets:What's one thing you'd love to try in bed but feel shy asking for?
+secrets:What do you like most in bed?
+secrets:What are you too shy to ask for in bed?
 secrets:When have you felt the sexiest with me?
 secrets:What helps you feel relaxed when we're alone in bed?
 dream:What's one fantasy about us you keep thinking about?
@@ -288,7 +288,7 @@ touch:What kind of touch gives you goosebumps?
 touch:Do you like a light or firm massage?
 touch,secrets:Where do you wish I'd touch you more often?
 kiss:Where do you like being kissed most?
-kiss:Which of our kisses would you want to try again in the dark?
+kiss:Do you like kissing in the dark?
 kiss:Would you like a kiss just below your ear?
 kiss:What makes a sweet kiss turn hot?
 tease:How do you like me to tease you?
@@ -297,17 +297,17 @@ tease:What do you do just to distract me?
 voice:What do you want me to whisper when the lights go out?
 voice:When does my voice sound the hottest to you?
 voice:What do you wish I'd say more when we're alone?
-lead:When would you like me to make the first move?
-lead,tease:Do you like to tease me first or wait for me to start?
-lead:If I make the first move, what should I avoid?
-lead:Do you want to take charge tonight or should I?
+lead:When do you want me to start flirting?
+lead,tease:Who likes teasing more, you or me?
+lead:What should I avoid doing tonight?
+lead:Who picks what we do tonight, you or me?
 lead,dream:In your favourite fantasy, who makes the first move?
 `),
 Dare: lines(`
 voice,secrets:Whisper one thing you're shy about asking for in bed.
 secrets:Tell me something you've always wanted to try in bed.
 secrets:Tell me one secret thought you had last night.
-dream:Tell me where you'd love to spend a night alone with me.
+dream:Pick a place for a night alone with me.
 dream:Tell me one fantasy about us you've never shared.
 dream:Tell me which part of your fantasy you'd try tonight.
 role:Pretend we just met. Ask me out.
@@ -318,7 +318,7 @@ touch:If I say yes, give me a slow shoulder massage.|40
 touch:Tell me where you want a soft touch right now.
 touch:If we both want to, give me a gentle back massage.|30
 touch:Show me on your own shoulder how you like to be touched.
-kiss:Ask for one slow kiss. If we kiss, ask if I'd like another.
+kiss:Ask me if I want a slow kiss or a quick one.
 kiss:If we both want to kiss, let me pick the speed.
 kiss:Ask if I want a soft kiss below my ear. Wait for a yes.
 kiss,touch:Ask if you can hold my face and kiss me slowly.
