@@ -1,339 +1,339 @@
 // One card per line. Optional seconds follow |. After Dark lines begin with topic IDs and a colon.
 // Use commas for multiple topic IDs. Unknown tags are excluded from play.
 const topics = {
-  secrets: "Bedroom confessions",
+  secrets: "Bedroom secrets",
   dream: "Fantasies",
   role: "Role-play",
   touch: "Touch & massage",
   kiss: "Kissing",
-  tease: "Teasing & anticipation",
-  voice: "Intimate talk",
-  lead: "Taking the lead"
+  tease: "Teasing",
+  voice: "Flirty talk",
+  lead: "Being in charge"
 };
 const lines = block => block.trim().split("\n").map(s => s.trim()).filter(Boolean);
 const decks = {
 Sweet: {
 Truth: lines(`
-Which ordinary moment with me would you frame?
+What moment with me would you love to live again?
 What did you tell yourself on the way to meet me?
-Which of my habits has rubbed off on you?
+What do you do now because I do it too?
 What tiny thing made you feel loved this week?
 Which song takes you straight back to us?
 What would our perfect lazy Sunday look like?
 When did you first feel you could be silly with me?
-What should we celebrate more often?
+What little win should we celebrate?
 Which childhood snack would you share with me?
 What part of your day do you wish I could see?
 What have I taught you without knowing it?
-Which inside joke deserves a holiday?
+What's a joke only we understand?
 How can I tell when you need quiet company?
-What do you hope we still do at eighty?
-What compliment from me stuck with you?
-Which of our plans went wonderfully wrong?
+What do you hope we still do when we're old?
+What nice thing did I say that you still remember?
+Which plan went wrong but turned out to be fun?
 What does home sound like to you?
 Which little tradition should we start tonight?
 What made you proud of yourself lately?
-When did I surprise you by remembering something?
-What would you put in our time capsule?
-Which season feels most like us and why?
-What kind of support helps before a tough day?
-Which of my expressions can you picture right now?
+What should we save to look at in ten years?
+Are we more like summer or winter? Why?
+How can I help when you have a bad day?
+Which face of mine can you copy best?
+What new thing should we learn together?
 What's something you want us to learn from scratch?
 What did you love doing as a kid that we could try?
 Which meal would you name after us?
 What's your favourite memory of laughing together?
 What would our dream kitchen always have in stock?
-Which of my quirks would you secretly miss?
+Which weird habit of mine would you miss?
 What made you feel brave recently?
 What would you thank our past selves for?
 What one-hour adventure should we plan?
-Which part of our story would make a good comic?
+What funny thing about us belongs in a cartoon?
 What do you wish I asked you about more often?
 How would you spend a rainy day with just ₹100?
 When did you feel especially understood by me?
 What's a promise you can make to yourself this month?
-What would a postcard from our future say?
+What would you tell us today if you could see our future?
 If tonight had a title, what would it be?
 `),
 Dare: lines(`
-Invent a three-step handshake together.
-Narrate our first meeting like a nature documentary.
-Give me a compliment for every letter in my initials.
-Mime a favourite shared memory for me to guess.
-Hum the theme song of our imaginary sitcom.
-Say something sweet in your fanciest royal voice.
-Make up an award for me and give the presentation speech.
-Draw our dream home in the air.
-Do a seated dance using only your eyebrows.|10
+Tell me two true things and one lie about our first date. Let me guess the lie.
+Tell the story of how we met like a cricket match.
+Say three things you like about me. You can't use ‘cute’ or ‘nice’.|15
+Act out a funny memory without talking. I'll guess what it is.
+Make up a funny song about our last fight over food.
+Try to make me laugh by speaking like a king.|15
+Give me a funny award and explain why I won.
+Describe our dream house. Add one silly rule for each room.
+Make me laugh using only your eyebrows.|10
 Invent a dessert inspired by my personality.
-Describe me using three colours and explain each.
-Pitch our next stay-at-home date like a movie trailer.
+Pick three emojis that fit me. Act them out.
+Make our next date sound like a scary movie.|20
 Make up a tiny poem that rhymes with moon.
-Act out your morning routine at triple speed.
-Give a weather forecast for our weekend.
-Choose a new name for our imaginary pet and call it over.
-Make a heart with your hands and give it a heartbeat.
+Act like me when I'm late and trying to get ready.
+Give a weather report for my mood when I'm hungry.
+Give our fake pet a name and act like it just ate my dinner.
+Tell me a sweet story using the words ‘pizza’, ‘ghost’ and ‘us’.
 Speak like a robot learning about love.|15
-List three things we make a good team at.
+Tell me three things we'd be great at as a team.|10
 Tell our story in exactly six words.
-Pretend to be a tour guide in this room.|20
-Create a secret signal that means “snack break”.
-Give me a pep talk for my next big day.
+Show me around this room like it's a five-star hotel.|20
+Make up a secret code for ‘save me the last bite’.
+Give me a big speech to help me get out of bed on Monday.
 Sing a sentence about your favourite meal.
-Make the face you think I make when I'm concentrating.
-Invent a holiday just for us and explain its traditions.
+Copy my face when I'm trying to hide a laugh.
+Make up a holiday just for us. What silly rule do we follow?
 Describe a perfect morning using only sounds.
-Tell me one thing I did recently that mattered.
-Sell me an imaginary blanket in a dramatic advert.|20
-Make up a lullaby for a sleepy potato.
-Do your best silent movie declaration of love.
-Name five tiny joys before time runs out.|20
-Choose a constellation for us and trace it in the air.
+Tell me one thing I did that made your day. Let me guess when.
+Try to sell me a magic pillow that fixes bad moods.|20
+Sing a sleepy song about a potato trying to find love.
+Act out ‘I love you’ without talking or making a heart.
+Name five things that make us both smile.|15
+Make up a news story about us winning a lifetime supply of snacks.
 Imitate a kitten seeing rain for the first time.
-Give us matching superhero names and powers.
-Say “you're wonderful” with three different emotions.
-Plan a two-course dinner using only one colour.
+Give us superhero names and one useless power each.
+Say ‘I missed you’ like you're angry, sleepy, then super happy.
+Plan dinner using only foods that start with the same letter.
 Tell a bedtime story in three sentences.
-Play an invisible instrument while I guess what it is.|15
+Play an air guitar solo like you're trying to win me back.|15
 Finish “My favourite thing about us is…” twice.
 `)
 },
 Flirty: {
 Truth: lines(`
 What did you notice about me in the first ten seconds?
-When have you caught me trying to look cool?
-What tiny gesture of mine makes you blush?
-Which outfit of mine deserves a repeat appearance?
+When did you catch me trying too hard to look cool?
+What do I do that makes you blush?
+What do you want to see me wear again?
 What was your first excuse to talk to me?
 When did you suspect I liked you back?
 How do you try to get my attention without words?
 Which nickname makes you melt a little?
 What's your idea of a perfect hello kiss?
 Which date would you like to relive with a twist?
-What does your face give away when you're flirting?
+How can I tell when you're flirting?
 What's an oddly attractive skill I have?
 What song would you ask me to slow dance to?
-What's your favourite kind of goodbye hug?
-Which playful challenge would you let me win?
+What would make you turn back for one more kiss?
+What game would you let me win just to see me smile?
 What would you say if we were meeting for the first time tonight?
-Which compliment would make it hard to keep a straight face?
-What's the cheesiest line that might actually work on you?
+What could I say to make you blush right now?
+What silly pickup line would actually work on you?
 When did you last get butterflies around me?
 What do you think my flirting style is?
 What do I do when I'm excited that you find cute?
 What's a sweet text you secretly hope to wake up to?
-Which would you pick, a long hug or three tiny kisses?
-What's your favourite excuse to sit close?
+Would you pick one long kiss or three quick ones?
+Have you ever made up a reason to spend more time with me?
 What detail would you put in a love note to me?
 How would you ask me out using only five words?
 What was your most awkward attempt at flirting with me?
-What makes a handhold feel special?
-What's the best part of watching a film together?
+When did you almost kiss me but change your mind?
+Have you ever missed part of a movie because you were looking at me?
 What would you cook to impress me?
 What makes you want to steal my hoodie?
 Which of our conversations felt like a date?
 What kind of eye contact makes you look away first?
 What do I do that distracts you mid-sentence?
-What would be our signature dance move?
+What song would make you pull me into a dance?
 What little surprise would turn an ordinary night into a date?
-Which of my laughs is your favourite?
-What do you find attractive about the way I think?
-What movie genre would our first kiss belong in?
+Which of my laughs do you like best?
+What have I said that made you think ‘wow, that's hot’?
+Would our first kiss fit a comedy or a love story?
 How would you flirt with me if you lost your voice?
 `),
 Dare: lines(`
-Try your worst pickup line with absolute confidence.
-Ask me out as if we're in a period drama.
-Offer a cosy hug and let me choose how long.
+Use your worst pickup line. Act like it works every time.
+Ask me out like the hero of a Bollywood movie.
+Try to make me blush in five words. No ‘love’ or ‘cute’.
 Flirt using only your eyes.|10
 Make up a nickname for me that sounds like a dessert.
-Propose a date using exactly three questions.
-Offer a kiss on the back of my hand.
-Give my smile a spectacularly biased review.
-Mime getting butterflies when I walk in.
+Ask me out using three questions. I can only say yes or no.
+Tell me what you thought when you first saw me. Now say what you wish you'd said.
+Rate my smile like a food critic who just fell in love.
+Act like I just walked in and you forgot how to flirt.
 Say my name like it's the last line of a romance film.
-Invent a flirty slogan for our imaginary café.
-Ask to hold hands and try a secret thumb handshake.
+Pretend you run a café. Flirt with me while taking my order.
+Make up a pickup line using the first thing you see in this room.
 Turn a boring grocery list into a love poem.
-Show me your best slow-motion wink.
-Whisper a compliment about something I do well.
-Offer a forehead kiss with a very formal invitation.
+Try to wink at me three times without smiling.
+Whisper something you like about me that you've never said before.
+Ask for a kiss like you're asking for a pay raise. Wait for my answer.
 Pretend you're trying to impress me with terrible magic.
-Give me three reasons to pick you for a second date.
-Describe our chemistry like a science teacher.
+Give me three reasons to go on a date with you. Make one a lie.
+Explain why we're good together like it's a maths problem.
 Play a round of “who smiles first”.|15
-Give an imaginary rose and explain its unusual colour.
-Do a seated shoulder shimmy to win my attention.|10
+Make up a cheesy ad for a date with you.|20
+Make up a dance to show how you feel when I text back.|10
 Invent a flirty knock-knock joke.
-Give me a compliment that starts with “It's unfair how…”
-Offer a cheek kiss and ask which side.
+Finish ‘It's unfair how good you look when…’
+Tell me how you'd ask for a kiss without using the word ‘kiss’.
 Pretend to forget your pickup line halfway through.
-Read an imaginary menu of three date ideas.
-Make up a two-line chorus about my eyes.
-Ask for a hug using only gestures, then wait for a clear yes.
-Try to make me blush without mentioning looks.|20
-Show how you'd greet me after a month apart, in mime.
-Say “I like you” like you're revealing a state secret.
-Describe the perfect kiss using only food metaphors.
-Give a dramatic apology for being so charming.
-Offer to sit shoulder to shoulder for a tiny duet.|15
-Pitch a romantic sequel to our most recent date.
-Demonstrate your best “come sit by me” look.
+Give me a flirty line that sounds sweet at first but has a second meaning.
+Give me three date ideas. One costs ₹0, one ₹100 and one ₹1 lakh.
+Try to make me say ‘yes’ to a date using only song names.
+Make me blush without talking about my looks.|20
+Act out seeing me after a month apart. No words or touching.
+Say ‘I like you’ like you're telling me a big secret.
+Describe our first kiss using only words for food.
+Say sorry for making me fall for you. Keep a straight face.
+Take turns adding one word to make the world's worst pickup line.|20
+Plan part two of our last date. Add a funny surprise.
+Flirt with me like we just matched on a dating app. I'll reply out loud.
 Make up a dance move named after me.
 Challenge me to finish “You had me at…”
-Send an air kiss in ridiculously slow motion.
+Ask me for a date in a fake voice. Stay in character until I answer.
 `)
 },
 Spicy: {
 Truth: lines(`
 What turns a good kiss into one you think about all day?
-What kind of lighting puts you in a romantic mood?
-Which quiet gesture makes you feel desired?
+What lights would you pick for a romantic night?
+What do I do that makes you feel wanted?
 What would you like me to ask before we get close?
-What makes anticipation fun for you?
+What makes waiting for a kiss fun?
 What kind of touch helps you relax after a long day?
-Which part of a slow dance feels most intimate?
+What part of a slow dance makes your heart beat faster?
 What's a turn-on that has nothing to do with looks?
-What do you wish I knew about your pace?
+When would you like me to slow down?
 How do you like to be invited into a kiss?
-What romantic fantasy could we create with just music?
-What makes you feel confident initiating affection?
+What dream date could we try with just one song?
+What helps you make the first move?
 What kind of teasing makes you laugh in a good way?
-What is one boundary you want us to honour every time?
-What's your favourite way to get cosy after a kiss?
+What's one thing you always want me to ask about first?
+What do you want me to say after a really good kiss?
 Which scent puts you in the mood for closeness?
-When do you feel most magnetic?
-What's a romantic scene you've imagined for us?
-Would you prefer a hand massage or a shoulder rub tonight?
-What kind of compliment makes you feel truly wanted?
-What's a good way to check in without breaking the mood?
-Which moment between us had the most chemistry?
-What do you love about the pause before a kiss?
-What would make a quiet night feel luxurious?
-What's a romantic cliché you'd secretly like to try?
+When do you feel the hottest?
+What have you imagined us doing on a night alone?
+If you could plan the first five minutes of tonight, what would happen?
+What words make you feel wanted?
+How should I ask if you're enjoying a kiss?
+When was it hardest to stop thinking about me?
+What goes through your mind right before we kiss?
+What would make a night at home feel like a fancy hotel stay?
+What cheesy movie moment would you love to try with me?
 What do you like hearing when we're close?
-How do you show you're in the mood for a cuddle?
-What makes a whisper more exciting than a text?
-Which small detail makes you remember a kiss?
-What would you put on a just-us playlist first?
-How do you like affection to start on a sleepy morning?
-What's a soft way to tell me you'd like more space?
+How do you let me know you want me to kiss you?
+What would sound better in a whisper than in a text?
+What do you remember most about our best kiss?
+What song would you play for a night alone with me?
+What would make waking up next to me extra fun?
+How would you tell me you need a break?
 What kind of kiss suits a rainy evening?
-What gives you butterflies even when you expect it?
-What's one thing you'd like to slow down and savour?
-What would make you feel pampered tonight?
-When is silence especially attractive?
-What colour makes you feel irresistible?
-What's a flirtatious promise you'd enjoy hearing?
+What still gives you butterflies every time?
+Which part of a date do you wish lasted longer?
+What would you love me to do just for you tonight?
+When is saying nothing hotter than talking?
+What colour makes you feel the sexiest?
+What would you love me to promise you for our next date?
 What would your ideal last minute before sleep look like?
 `),
 Dare: lines(`
-Offer a slow kiss and let me set the pace.
-Ask to give my hands a gentle massage.|30
-Describe a romantic evening in a low, unhurried voice.|20
-Offer a soft kiss on my shoulder.
-Hold my gaze and name one thing you find irresistible.
-Ask to trace a tiny heart on my palm.
+Ask for a slow kiss. If I say yes, let me set the pace.
+Tell me two things that turn you on. Let me guess which one you noticed first.
+Describe a perfect night with me. Start with ‘The door closes and…’|20
+Give me two choices for a kiss. Ask if I want either one.
+Look me in the eyes and tell me what makes you want to kiss me.
+Try to make me blush using only questions.|20
 Whisper a date idea that starts at midnight.
-Invite me to sway with you while seated.|30
-Ask which kind of hug I want and offer it.
-Tell me how you'd set the scene for our perfect kiss.
-Offer a gentle shoulder massage and check the pressure.|30
-Give me a slow smile before you say my name.|10
-Ask to brush your fingertips along my forearm.|15
-Describe my most attractive habit as a confession.
-Offer a kiss on each cheek, with a pause between.
-Ask to rest your forehead against mine.|15
-Whisper three words that describe our chemistry.
-Ask to hold my hand and give it one gentle squeeze.
-Tell me one way I can make you feel desired.
-Invite me to pick a slow dance song and hum the opening.
-Offer a soft kiss on my wrist.
-Describe a kiss as if it were a piece of music.
-Ask to sit close and share a quiet moment.|20
-Give a sultry reading of the phrase “breakfast is ready”.
-Ask me where a gentle kiss would be welcome, then check again.
-Tell me what you'd love to hear whispered tonight.
-Offer a gentle fingertip massage, one finger at a time.|25
-Say “may I kiss you?” in your most charming voice and wait.
-Offer a cuddle with my choice of distance.|30
-Name a boundary and make up a sweet way to check it.
-Invite me to mirror your slow hand movements.|20
-Describe the most tempting part of a night in with me.
-Offer a lingering kiss on the cheek.
-Ask to draw an invisible star on my shoulder.
-Tell me the exact moment you wanted to kiss me on a date.
-Offer to sit back to back and relax together.|30
-Whisper a compliment, then repeat it with a grin.
-Give me two gentle ways to be pampered and offer my pick.
-Ask to cradle my hand between yours.|20
-Finish “Tonight, I'd love it if we…” with a soft invitation.
+Make up a slow dance where every time we smile, we have to say something flirty.|30
+Tell me the last time I looked hot without trying. Act out what I was doing.
+Describe a kiss you'd like to try. Leave out one detail for me to guess.
+Tell me how you would flirt if we had to keep our date a secret in a movie.|30
+Say my name like you're trying to make me forget what I was saying.
+Tell me one thing you've wanted to ask me on a date but felt too shy to say.
+Finish ‘I can't focus when you…’ three different ways.
+Ask if I want two kisses. If yes, let me pick where and when for each one.
+Act like we're on a first date and you want a second one tonight.|20
+Whisper three things about me you find hot. No repeats.
+Make up a secret code for ‘I'd love a kiss’. Try it out and wait for my answer.
+Tell me a small thing I do that makes you feel wanted. Now say how you'd ask for it.
+Pick a song for our first slow dance. Change one line to make it about us.
+Sell me on a midnight date in just ten words.
+Describe our last kiss like a sports replay. Add slow motion.
+Try to get me to say ‘wow’ with one flirty line.
+Make ‘breakfast is ready’ sound as hot as you can.
+Ask where I'd like a kiss. If we're both up for it, give me one there.
+Tell me what you'd love to hear me whisper tonight.
+Say one line you'd use to flirt with me today, then one you'd use at age 80.
+Ask for a kiss in your sweetest voice, then your boldest. Let me pick either or neither.
+Play ‘Would you rather?’ Give me two bold date ideas and tell me your pick too.
+Name one thing you don't want tonight and one thing you might like.
+Take turns saying ‘I dare you to…’ with silly, flirty endings. Just talk.|20
+Tell me how you'd turn a boring evening into a date worth staying up for.
+Tell me how you knew you wanted to kiss me. Give me three clues to guess the day.
+Ask me to pick a word. Use it in a flirty line before time runs out.|15
+Act out what you were thinking the last time we almost kissed.
+Pretend we have one minute before a movie starts. Use one line to make me forget the movie.
+Whisper something sweet, then change one word to make it bold.
+Make up a rule for a kissing game. Ask me if I'd like to try it.
+Give me two true stories and one lie about times you wanted to kiss me. Let me guess.
+Finish ‘Tonight, I'd love it if we…’ and ask how I feel about it.
 `)
 },
 "After Dark": {
 Truth: lines(`
-secrets:What bedroom preference took you the longest to admit to yourself?
-secrets:What's a little luxury you secretly crave in bed?
-secrets:When have you felt most confident behind closed doors?
-secrets:What's something you wish I understood about the way you unwind in bed?
-dream:What would happen in the opening minute of your favourite private fantasy?
-dream:If our bedroom could become any imaginary hideaway, what would it look like?
-dream:What fantasy do you enjoy keeping purely imaginary?
-dream,role:What fictional identities would you give us for a night?
-role:Which sounds more tempting to play, mysterious rivals or long-lost lovers?
-role:What would your alter ego wear for a date in our room?
-role:What would be your opening line as a charming stranger?
-touch:Where do you most enjoy a light touch when we're curled up together?
-touch:What kind of caress gives you the nicest shivers?
-touch:What pressure and rhythm make a massage feel sensual to you?
+secrets:What took you a while to realise you like in bed?
+secrets:What's one thing you'd love to try in bed but feel shy asking for?
+secrets:When have you felt the sexiest with me?
+secrets:What helps you feel relaxed when we're alone in bed?
+dream:How does your favourite fantasy about us start?
+dream:If our bedroom could turn into any place tonight, where would we be?
+dream:What do you like to dream about but don't want to try?
+dream,role:Who would we pretend to be in your favourite fantasy?
+role:Would you rather play two people who love to argue or two exes who still like each other?
+role:If you played a movie star on a secret date with me, what would you wear?
+role:If we pretended we'd just met, how would you flirt with me?
+touch:Where do you like a soft touch when we're in bed?
+touch:What kind of touch gives you goosebumps?
+touch:How do you like a massage to start?
 touch,secrets:What's a favourite kind of touch in bed you've never asked me for?
-kiss:What kind of kiss would make you lose your train of thought?
-kiss:Where would you love a trail of soft kisses to end?
-kiss:What changes a kiss from sweet to electric for you?
-tease:What kind of playful suspense makes you lean closer?
-tease:How long is the perfect pause before a romantic surprise?
-tease:What do you do on purpose because you know it distracts me?
-voice:What would you love me to murmur when the lights go out?
-voice:Which tone of my voice gets under your skin in the best way?
-voice:What intimate compliment would you like to hear more often?
-voice,secrets:What do you wish you were bolder about saying in bed?
+kiss:What kind of kiss would make you forget what you were saying?
+kiss:Which of our kisses would you want to try again in the dark?
+kiss:Where would you want a line of soft kisses to end?
+kiss:What makes a sweet kiss turn hot?
+tease:How do you like me to tease you?
+tease:What do you love making me wait for?
+tease:What do you do on purpose just to make me lose focus?
+voice:What do you want me to whisper when the lights go out?
+voice:When does my voice sound the hottest to you?
+voice:What do you wish I'd say more when we're alone?
 lead:When would you like me to make the first move?
-lead:What makes it easy to change your mind when I'm leading?
-lead:What would your ideal night look like if you set the entire pace?
-lead,dream:In a fantasy you direct, what's my first cue?
-tease,kiss:What do you wish I'd do in the few seconds before our next kiss?
+lead,tease:When you're in charge, how do you like to tease me?
+lead:When I take the lead, how can I make it easy for you to say ‘stop’?
+lead:What would we do first if you planned the whole night?
+lead,dream:If you were in charge of a dream date, what would you ask me to do first?
 `),
 Dare: lines(`
-voice,secrets:Complete “Behind closed doors, I'm surprisingly…” with a bedroom confession.
-secrets:Share one bedroom wish as a question I can answer later.
-secrets:Tell me one private detail you remember about a night we stayed up late.
-dream:Describe our dream getaway starting with the moment the bedroom door closes.
-dream:Give a private fantasy a movie title and a one-sentence plot.
-dream:Describe the lighting, music and mood of your boldest imaginary date.
-role:Play a mysterious stranger trying to win a date with me in three lines.
-role:Act out a dramatic reunion between two grown-up sweethearts.|25
-role:Invent a secret identity and flirt with me in character.|20
-role,voice:Whisper an invitation as a royal sending for a secret sweetheart.
-touch:Offer a slow shoulder rub over clothing, checking in midway.|40
-touch:Ask to trace a lazy spiral from my wrist toward my elbow.|20
-touch:Offer a gentle upper-back massage over clothing at my chosen pace.|30
-touch:Ask to glide your fingertips over my knuckles as slowly as you can.|15
-kiss:Offer one unhurried kiss, then ask if I'd like another.
-kiss:Ask to leave a little trail of kisses from my hand to my wrist.
-kiss:Offer a soft kiss just below my ear, if that spot is welcome.
-kiss,touch:Ask to cup my cheek gently while we share a slow kiss.
-tease:Give me your most distracting look, then turn away with a smile.|10
-tease:Try to make me blush with nothing but a raised eyebrow and a grin.|15
-tease:Mime unwrapping a very intriguing imaginary gift in slow motion.|20
-tease,kiss:Ask if I want a kiss, then offer a playful countdown if I say yes.
+voice,secrets:Finish ‘One thing I've been too shy to say in bed is…’
+secrets:Tell me one thing you'd like to try in bed. Ask how I feel about it.
+secrets:Tell me a secret thought you had the last time we stayed up late.
+dream:Describe a dream night with me. Start when the bedroom door closes.
+dream:Give your fantasy a movie name. Tell me the story in one line.
+dream:Tell me where your boldest dream date starts and how it ends.
+role:Pretend we just met. Try to get a date with me in three lines.
+role:Pretend we're old flames meeting again after years. What do you say first?|25
+role:Pick a fake name and a job. Flirt until I guess your job.|20
+role,voice:Play a prince or princess. Whisper why you asked me to meet you at midnight.
+touch:Offer a slow shoulder massage over my clothes. Ask if it feels good halfway through.|40
+touch:Name two places you'd like a soft touch. Let me guess which one makes you blush.
+touch:Offer a gentle back massage over my clothes. If I say yes, let me pick the speed.|30
+touch:Tell me how you'd like a massage to start. Show me on your own shoulder.|15
+kiss:Ask for one slow kiss. If I say yes, pause after it and ask if I'd like another.
+kiss:Ask if I want a kiss that starts sweet and gets bolder. Let me set the pace.
+kiss:Ask if I want a soft kiss just below my ear. Wait for a yes.
+kiss,touch:Ask if you can hold my face gently and kiss me slowly.
+tease:Try to make me look away first. You can wink but you can't laugh.|15
+tease:Tell me one thing you know makes me blush. Try to top it in five words.
+tease:Start a flirty sentence and leave out the last word. Give me three guesses.
+tease,kiss:Ask if I want a kiss. If yes, let me pick a countdown or a surprise.
 voice:Whisper a sentence that starts “When it's just us, I want…”
-voice:Say my name three ways, sleepy, breathless and completely smitten.
-voice:Speak softly about the one thing I do that makes you melt.|15
-voice,secrets:Whisper a bedroom compliment you've been saving for the right moment.
-lead:Direct a silent duet of glances, smiles and slow turns of the head.|20
-lead:Choose the mood for our next minute and invite me to join you.
-lead,touch:Ask to guide my hand to a spot on your arm you'd like gently stroked.
-lead,role:Play a confident dance instructor and lead a seated, hands-free sway.|25
+voice:Say my name like you're sleepy, then shy, then madly in love.
+voice:Tell me in a low voice what I do that drives you crazy.|15
+voice,secrets:Whisper something you love about me in bed but haven't said yet.
+lead:Make up three rules for a dream date. Let me change one.
+lead:Plan our next minute using three choices. Let me say yes or no to each one.
+lead,touch:Talk me through your perfect massage. Tell me where to start and when to slow down.
+lead,role:Play a dance teacher who's trying to flirt. Teach me two moves without getting shy.|25
 `)
 }
 };
@@ -344,7 +344,7 @@ I asked my bank for a little interest. It left me on read.
 Are you a parking ticket? Because I can't afford another night like this.
 I failed my exam on electricity. Shocking, given my potential.
 I flirt in lowercase because I'm afraid of commitment to capital.
-Our first date had chemistry. Unfortunately it was mostly inert gas.
+We had a spark on our first date. Then the charger broke.
 I bought a ceiling fan. It just stands there shouting “Go ceiling!”
 My budget and I are seeing other numbers.
 I asked the librarian for a book on flirting. She said “Check me out.” I panicked.
@@ -353,7 +353,7 @@ I told my plants I'm an adult now. A moment of silence for the plants.
 I studied all night for an open-book exam. Wrong book. Great novel.
 You must be a keyboard. You're just my type, and I keep losing control.
 My wallet is like an onion. Opening it makes me cry.
-What do you call two birds in love? Tweethearts.
+Why did the phone blush? It got a text saying ‘I'm into you’.
 I put my phone on airplane mode. Still waiting for the legroom.
 My date asked where I see myself in five years. Apparently “still paying for dinner” killed the mood.
 I have a joke about construction. I'm still working on it.
@@ -370,13 +370,13 @@ What do you call fake spaghetti? An impasta.
 Our date was so quiet the candle cleared its throat.
 I got a zero in geography. Now I have no idea where I went wrong.
 My pillow knows all my secrets. Luckily it's very down to earth.
-I told my suitcase we couldn't afford a holiday. Now I'm dealing with emotional baggage.
+I told my bag we can't afford a trip. Now we're both empty.
 Are you Wi-Fi? I feel a connection, but the bedroom signal needs work.
 I started a band called 999 Megabytes. We still haven't got a gig.
 My cooking is so romantic, even the smoke alarm sings.
 My professor said my essay was moving. Straight to the recycling bin.
 I used to hate facial hair. Then it grew on me.
-I have a thing for curtains. They really know how to set the mood and draw me in.
+Are you a light switch? One touch and the whole mood changes.
 Adulting is getting excited about a sponge with a handle.
 I told you I was good with my hands. Pass the jar. Actually, pass it back.
 My love life is like a group project. I'm just glad you showed up.
@@ -384,11 +384,11 @@ I tried a joke about paper. It was tearable.
 I asked my salary to stay the night. Rent picked it up early.
 Why did the banana blush? It saw the salad dressing.
 My date said “tell me something dirty”. So I explained the state of my keyboard.
-I aced the exam on procrastination. Results coming eventually.
+I was going to study how to stop being lazy. Maybe tomorrow.
 I only know 25 letters of the alphabet. I don't know why.
 Our bed is a time machine. One cuddle and suddenly we're late.
 I bought a vacuum last week. So far it's collecting dust.
-I put “financially stable” on my vision board. The tape was repossessed.
+I put ‘get rich’ on my wall. Now I can't afford the rent.
 You had me at “I cancelled our plans and made snacks”.
 Why can't a nose be twelve inches long? Then it would be a foot.
 I tried to be mysterious on our date. Forgot my own name.
@@ -397,5 +397,5 @@ My fridge light turns on just for me. Finally, someone who's excited to see me a
 I told my alarm we should take a break. It said “see you in nine minutes”.
 My maths exam asked me to find X. I'm in a healthy relationship, so I declined.
 I like my romance like my tea. Hot, sweet and nowhere near my laptop.
-I wanted to end with a joke about a kiss. I couldn't quite land it.
+I had a joke about a kiss. Want the short one or the long one?
 `);
